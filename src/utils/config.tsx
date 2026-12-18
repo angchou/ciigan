@@ -1,9 +1,8 @@
 "use client";
 
-import React from "react";
+import React, { useEffect } from "react";
 import i18n from "i18next";
 import { initReactI18next, I18nextProvider } from "react-i18next";
-import LanguageDetector from "i18next-browser-languagedetector";
 
 import en_about_me from "./en/about-me.json";
 import vi_about_me from "./vi/about-me.json";
@@ -25,44 +24,38 @@ import en_taskbar from "./en/taskbar.json";
 import vi_taskbar from "./vi/taskbar.json";
 
 if (!i18n.isInitialized) {
-  i18n
-    .use(LanguageDetector)
-    .use(initReactI18next)
-    .init({
-      debug: true,
-      resources: {
-        en: {
-          about_me: en_about_me,
-          experience: en_experience,
-          projects: en_projects,
-          education: en_education,
-          activities: en_activities,
-          stacks: en_stacks,
-          certificates: en_certificates,
-          contacts: en_contacts,
-          taskbar: en_taskbar,
-        },
-        vi: {
-          about_me: vi_about_me,
-          experience: vi_experience,
-          projects: vi_projects,
-          education: vi_education,
-          activities: vi_activities,
-          stacks: vi_stacks,
-          certificates: vi_certificates,
-          contacts: vi_contacts,
-          taskbar: vi_taskbar,
-        },
+  i18n.use(initReactI18next).init({
+    debug: false,
+    lng: "en",
+    resources: {
+      en: {
+        about_me: en_about_me,
+        experience: en_experience,
+        projects: en_projects,
+        education: en_education,
+        activities: en_activities,
+        stacks: en_stacks,
+        certificates: en_certificates,
+        contacts: en_contacts,
+        taskbar: en_taskbar,
       },
-      fallbackLng: "en",
-      detection: {
-        order: ["localStorage", "navigator"],
-        caches: ["localStorage"],
+      vi: {
+        about_me: vi_about_me,
+        experience: vi_experience,
+        projects: vi_projects,
+        education: vi_education,
+        activities: vi_activities,
+        stacks: vi_stacks,
+        certificates: vi_certificates,
+        contacts: vi_contacts,
+        taskbar: vi_taskbar,
       },
-      react: {
-        useSuspense: false,
-      },
-    });
+    },
+    fallbackLng: "en",
+    react: {
+      useSuspense: false,
+    },
+  });
 }
 
 export default function I18nProvider({
@@ -70,5 +63,27 @@ export default function I18nProvider({
 }: {
   children: React.ReactNode;
 }) {
+  useEffect(() => {
+    const saved = localStorage.getItem("i18nextLng");
+    const preferred = saved || navigator.language || "en";
+    const target = preferred.startsWith("vi") ? "vi" : "en";
+
+    if (target !== i18n.language) {
+      i18n.changeLanguage(target);
+    }
+    document.documentElement.lang = target;
+
+    const handleLanguageChanged = (lng: string) => {
+      const normalized = lng.startsWith("vi") ? "vi" : "en";
+      localStorage.setItem("i18nextLng", normalized);
+      document.documentElement.lang = normalized;
+    };
+
+    i18n.on("languageChanged", handleLanguageChanged);
+    return () => {
+      i18n.off("languageChanged", handleLanguageChanged);
+    };
+  }, []);
+
   return <I18nextProvider i18n={i18n}>{children}</I18nextProvider>;
 }

@@ -3,7 +3,7 @@ import minecart from "../assets/chars/minecart.png";
 
 export default function RunningChocobo() {
   return (
-    <div className="@container w-full max-w-7xl overflow-hidden bg-transparent border-x border-[var(--border-color)]">
+    <div className="@container w-full max-w-[1440px] overflow-hidden bg-transparent border-x border-[var(--border-color)]">
       <div className="relative flex items-end w-fit animate-chocobo-run">
         <img src={minecart.src} className="xl:h-15 h-10" alt="" />
         <img src={chocobo.src} className="xl:h-20 h-15 -scale-x-100" alt="" />

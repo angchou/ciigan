@@ -48,7 +48,7 @@ html.dark {
 
 @layer components {
   .btn-glass {
-    @apply top-2 z-50 p-2.5 rounded-full backdrop-blur-xl border-2 transition-all duration-300 shadow-xl cursor-pointer lg:hover:scale-105 active:scale-95 flex items-center justify-center gap-1 font-bold text-xs;
+    @apply p-2.5 rounded-full backdrop-blur-xl border-2 transition-all duration-300 shadow-xl cursor-pointer lg:hover:scale-105 active:scale-95 flex items-center justify-center gap-1 font-bold text-xs;
 
     @apply bg-black/40 border-black/15 text-white hover:border-black/50 hover:bg-black/60;
   }
@@ -66,8 +66,34 @@ body {
   background: var(--background);
   color: var(--text-color);
   transition:
+    opacity 0.18s ease-out,
     background-color 0.3s ease,
     color 0.3s ease;
+}
+
+html.lang-switching body {
+  opacity: 0.35;
+  transition: opacity 0.12s ease-in;
+}
+
+html.theme-transitioning *,
+html.theme-transitioning *::before,
+html.theme-transitioning *::after {
+  transition: none !important;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 9999;
 }
 
 .shine-card::before {
