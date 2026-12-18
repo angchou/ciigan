@@ -8,27 +8,51 @@
   "items": {
     "1": {
       "course_name": "Google IT Automation with Python",
-      "company": "Google",
+      "company": "Google Career Certificates",
       "platform": "Coursera",
       "summary": "Chứng chỉ chuyên nghiệp gồm 6 khóa học bao quát về lập trình Python, Git/GitHub, tương tác với hệ điều hành và quản trị hệ thống. Thể hiện năng lực viết code tự động hóa công việc, quản lý tài nguyên đám mây và xử lý các kịch bản sự cố Công nghệ thông tin phức tạp."
     },
     "2": {
       "course_name": "Google Data Analytics",
-      "company": "Google",
+      "company": "Google Career Certificates",
       "platform": "Coursera",
       "summary": "Chứng chỉ chuyên nghiệp gồm 8 khóa học về làm sạch, phân tích và trực quan hóa dữ liệu bằng SQL, lập trình R, Tableau và bảng tính. Thành thạo việc chuyển đổi dữ liệu thô thành thông tin phân tích giá trị, hỗ trợ ra quyết định dựa trên dữ liệu."
     },
     "3": {
       "course_name": "Google Advanced Data Analytics",
-      "company": "Google",
+      "company": "Google Career Certificates",
       "platform": "Coursera",
       "summary": "Chứng chỉ chuyên nghiệp nâng cao gồm 7 khóa học về phân tích thống kê, mô hình hóa dự báo và Machine Learning sử dụng Python. Thể hiện chuyên môn sâu về quy trình Data Science nâng cao, phân tích khám phá dữ liệu (EDA) và các mô hình hồi quy."
     },
     "4": {
       "course_name": "Google AI Essentials",
-      "company": "Google",
+      "company": "Google Career Certificates",
       "platform": "Coursera",
       "summary": "Chứng chỉ chuyên môn gồm các module Google AI: Nền tảng AI, Ứng dụng AI trong lập kế hoạch, nghiên cứu, sáng tạo nội dung, phân tích dữ liệu và phát triển ứng dụng. Ứng dụng thành thạo các công cụ Generative AI vào công việc hàng ngày và tối ưu hóa quy trình làm việc."
+    },
+    "5": {
+      "course_name": "Chứng chỉ TOEIC (Trình độ B2)",
+      "company": "ETS / IIG Vietnam",
+      "platform": "Cấp tháng 6/2024",
+      "summary": "Đạt 780 điểm Listening & Reading, 170 điểm Speaking và 165 điểm Writing (tương đương trình độ B2). Thể hiện khả năng sử dụng tiếng Anh tốt trong giao tiếp kỹ thuật, đọc hiểu tài liệu chuyên ngành và làm việc nhóm."
+    },
+    "6": {
+      "course_name": "Agile Project Management",
+      "company": "Google Career Certificates",
+      "platform": "Coursera",
+      "summary": "Hoàn thành với điểm tuyệt đối 100%. Bao quát tư duy Agile, khung làm việc Scrum, lập kế hoạch sprint, quản lý backlog và điều phối nhóm phát triển sản phẩm theo quy trình lặp."
+    },
+    "7": {
+      "course_name": "Google Data Analysis with Python",
+      "company": "Google Career Certificates",
+      "platform": "Coursera",
+      "summary": "Hoàn thành với điểm tuyệt đối 100%. Tập trung vào xử lý dữ liệu, phân tích khám phá dữ liệu (EDA), trực quan hóa và rút ra các nhận định kinh doanh có cấu trúc bằng Python."
+    },
+    "8": {
+      "course_name": "Introduction to Git and GitHub",
+      "company": "Google Career Certificates",
+      "platform": "Coursera",
+      "summary": "Hoàn thành với điểm tuyệt đối 100%. Bao gồm các kiến thức nền tảng về quản lý phiên bản, quy trình branch/merge, pull request, review code và cộng tác phát triển phần mềm trên Git và GitHub."
     }
   }
 }

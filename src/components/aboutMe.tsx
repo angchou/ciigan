@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useTranslation } from "next-i18next/pages";
 
 import vivi from "../assets/chars/vivi.png";
@@ -14,7 +13,7 @@ const pages = [
   },
   {
     label: "Resume",
-    href: "",
+    href: "/ChauGiaAn_BusinessAnalysisIntern_CV.pdf",
   },
 ];
 
@@ -32,7 +31,7 @@ export default function AboutMe() {
       id="about"
       className="border-b border-[var(--border-color)] flex justify-center w-full px-4 sm:px-6"
     >
-      <div className="border-x border-[var(--border-color)] py-6 sm:py-10 px-4 sm:px-8 w-full flex justify-center">
+      <div className="border-x border-[var(--border-color)] py-6 sm:py-10 px-4 sm:px-8 w-full max-w-7xl flex justify-center">
         <div className="flex flex-col min-[880px]:flex-row gap-6 md:gap-8 max-w-6xl cursor-default">
           <div className="w-full md:w-auto shrink-0">
             <h1 className="font-bungee text-3xl sm:text-4xl lg:text-5xl cursor-pointer tracking-wide">
@@ -40,7 +39,7 @@ export default function AboutMe() {
             </h1>
             <div className="mt-4 flex flex-wrap gap-2">
               {pages.map((page, index) => (
-                <Link
+                <a
                   href={page.href}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -48,7 +47,7 @@ export default function AboutMe() {
                   className="py-1 px-3 border border-[var(--border-color)] rounded-full hover:bg-[var(--background-hover)] hover:text-[var(--text-hover)] transition"
                 >
                   {t("link." + page.label)}
-                </Link>
+                </a>
               ))}
             </div>
             <div className="w-full flex justify-end">

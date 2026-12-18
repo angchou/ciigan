@@ -1,4 +1,10 @@
 {
+  "logicfood": {
+    "name": "LogicFood",
+    "type": "School project",
+    "role": "Fullstack developer",
+    "desc": "Built a fast-food e-commerce web application with optimized backend and frontend performance for smooth menu browsing, ordering, and store management. Streamlined cloud deployment using Supabase for the database, Render for the backend API, and Vercel for the frontend."
+  },
   "coffee_pos": {
     "name": "Coffee POS",
     "type": "School project",

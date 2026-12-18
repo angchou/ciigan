@@ -8,27 +8,51 @@
   "items": {
     "1": {
       "course_name": "Google IT Automation with Python",
-      "company": "Google",
+      "company": "Google Career Certificates",
       "platform": "Coursera",
       "summary": "Professional Certificate bundling 6 courses covering Python programming, Git/GitHub, OS interaction, and system administration. Demonstrates expertise in writing code to automate tasks, managing cloud resources, and solving complex IT troubleshooting scenarios."
     },
     "2": {
       "course_name": "Google Data Analytics",
-      "company": "Google",
+      "company": "Google Career Certificates",
       "platform": "Coursera",
       "summary": "Professional Certificate bundling 8 courses covering data cleaning, analysis, and visualization using SQL, R programming, Tableau, and spreadsheets. Demonstrates proficiency in transforming raw data into actionable business insights and data-driven decision-making."
     },
     "3": {
       "course_name": "Google Advanced Data Analytics",
-      "company": "Google",
+      "company": "Google Career Certificates",
       "platform": "Coursera",
       "summary": "Professional Certificate bundling 7 advanced courses in statistical analysis, predictive modeling, and machine learning using Python. Demonstrates expertise in advanced data science workflows, EDA, regression models, and exploratory data analysis."
     },
     "4": {
       "course_name": "Google AI Essentials",
-      "company": "Google",
+      "company": "Google Career Certificates",
       "platform": "Coursera",
       "summary": "Specialization certificate bundling 5 completed Google AI modules: AI Fundamentals, AI for Brainstorming and Planning, AI for Research and Insights, AI for Writing and Communicating, AI for Content Creation, AI for Data Analysis, and AI for App Building. Demonstrates fluency in applying generative AI tools across everyday workflows, content creation, and analysis."
+    },
+    "5": {
+      "course_name": "TOEIC Certificate (B2 Level)",
+      "company": "ETS / IIG Vietnam",
+      "platform": "Issued Jun 2024",
+      "summary": "Achieved 780 in Listening & Reading, 170 in Speaking, and 165 in Writing (CEFR B2 level). Demonstrates strong professional English proficiency across technical communication, documentation, and cross-functional collaboration."
+    },
+    "6": {
+      "course_name": "Agile Project Management",
+      "company": "Google Career Certificates",
+      "platform": "Coursera",
+      "summary": "Completed with Grade Achieved 100%. Covers Agile philosophy, Scrum framework, sprint planning, backlog management, value-driven delivery, and coaching Agile teams for iterative product development."
+    },
+    "7": {
+      "course_name": "Google Data Analysis with Python",
+      "company": "Google Career Certificates",
+      "platform": "Coursera",
+      "summary": "Completed with Grade Achieved 100%. Focuses on data wrangling, exploratory data analysis (EDA), data visualization, and deriving structured analytical insights using Python."
+    },
+    "8": {
+      "course_name": "Introduction to Git and GitHub",
+      "company": "Google Career Certificates",
+      "platform": "Coursera",
+      "summary": "Completed with Grade Achieved 100%. Covers version control fundamentals, branching and merging workflows, pull requests, code reviews, and collaborative software development using Git and GitHub."
     }
   }
 }

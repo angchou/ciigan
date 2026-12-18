@@ -4,6 +4,7 @@ import AboutMe from "../components/aboutMe";
 import MyExperiences from "../components/myExperience";
 import Projects from "../components/projects";
 import Education from "../components/education";
+import Activities from "../components/activities";
 import Stacks from "../components/stacks";
 import GithubStats from "../components/githubStats";
 import Contacts from "../components/contacts";
@@ -21,6 +22,7 @@ const Home = () => {
       <MyExperiences />
       <Projects />
       <Education />
+      <Activities />
       <Stacks />
       <Certificate />
       <GithubStats />

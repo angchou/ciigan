@@ -1,4 +1,10 @@
 {
+  "logicfood": {
+    "name": "LogicFood",
+    "type": "Đồ án môn học",
+    "role": "Lập trình Fullstack",
+    "desc": "Xây dựng website bán đồ ăn nhanh với backend và frontend được tối ưu hiệu năng cho trải nghiệm xem thực đơn, đặt món và quản lý mượt mà. Triển khai đơn giản và ổn định thông qua Supabase (cơ sở dữ liệu), Render (backend) và Vercel (frontend)."
+  },
   "coffee_pos": {
     "name": "Hệ thống máy POS cho quán cà phê",
     "type": "Đồ án môn học",

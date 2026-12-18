@@ -11,6 +11,9 @@
   "education": {
     "name": "Education"
   },
+  "activities": {
+    "name": "Activities"
+  },
   "stacks": {
     "name": "Stacks"
   },

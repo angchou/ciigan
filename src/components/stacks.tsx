@@ -2,17 +2,33 @@
 
 import { useTranslation } from "react-i18next";
 
-import cplusplus from "../assets/cplusplus.png";
-import java from "../assets/java.png";
-import mysql from "../assets/mysql.png";
-import node from "../assets/node.png";
-import react from "../assets/react.png";
-import vue from "../assets/vue.png";
-import tailwind from "../assets/tailwind.png";
-import python from "../assets/python.png";
-import spring from "../assets/springboot.png";
-import jwt from "../assets/jwt.png";
-import oauth2 from "../assets/oauth2.png";
+import cplusplus from "../assets/cplusplus.svg";
+import css from "../assets/css.svg";
+import html from "../assets/html.svg";
+import java from "../assets/java.svg";
+import javascript from "../assets/javascript.svg";
+import typescript from "../assets/typescript.svg";
+import mysql from "../assets/mysql.svg";
+import postgresql from "../assets/postgresql.svg";
+import oracle from "../assets/oracle.svg";
+import node from "../assets/node.svg";
+import react from "../assets/react.svg";
+import vue from "../assets/vue.svg";
+import tailwind from "../assets/tailwind.svg";
+import python from "../assets/python.svg";
+import rLang from "../assets/r.svg";
+import spring from "../assets/springboot.svg";
+import jwt from "../assets/jwt.svg";
+import oauth2 from "../assets/oauth2.svg";
+import git from "../assets/git.svg";
+import docker from "../assets/docker.svg";
+import figma from "../assets/figma.svg";
+import drawio from "../assets/drawio.svg";
+import powerbi from "../assets/powerbi.svg";
+import excel from "../assets/excel.svg";
+import trello from "../assets/trello.svg";
+import notion from "../assets/notion.svg";
+import uml from "../assets/uml.svg";
 
 const tech_stacks = [
   {
@@ -22,6 +38,10 @@ const tech_stacks = [
       { key: "react", label: "React", src: react },
       { key: "vue", label: "Vue.js", src: vue },
       { key: "tailwind", label: "Tailwind CSS", src: tailwind },
+      { key: "typescript", label: "TypeScript", src: typescript },
+      { key: "javascript", label: "JavaScript", src: javascript },
+      { key: "html", label: "HTML", src: html },
+      { key: "css", label: "CSS", src: css },
     ],
   },
   {
@@ -31,6 +51,7 @@ const tech_stacks = [
       { key: "java", label: "Java", src: java },
       { key: "node", label: "Node.js", src: node },
       { key: "python", label: "Python", src: python },
+      { key: "r", label: "R", src: rLang },
       { key: "cplusplus", label: "C++", src: cplusplus },
       { key: "spring", label: "Spring Boot", src: spring },
     ],
@@ -39,11 +60,36 @@ const tech_stacks = [
     id: "database",
     name: "database",
     type: "management",
-    list: [{ key: "mysql", label: "MySQL", src: mysql }],
+    list: [
+      { key: "mysql", label: "MySQL", src: mysql },
+      { key: "postgresql", label: "PostgreSQL", src: postgresql },
+      { key: "oracle", label: "Oracle Database", src: oracle },
+    ],
+  },
+  {
+    name: "business analysis",
+    type: "analysis",
+    list: [
+      { key: "uml", label: "UML / BPMN", src: uml },
+      { key: "figma", label: "Figma", src: figma },
+      { key: "drawio", label: "Draw.io", src: drawio },
+      { key: "powerbi", label: "Power BI", src: powerbi },
+      { key: "excel", label: "Excel", src: excel },
+      { key: "trello", label: "Trello", src: trello },
+      { key: "notion", label: "Notion", src: notion },
+    ],
+  },
+  {
+    name: "devops & tools",
+    type: "tools",
+    list: [
+      { key: "git", label: "Git / GitHub", src: git },
+      { key: "docker", label: "Docker", src: docker },
+    ],
   },
   {
     name: "security",
-    type: "tools",
+    type: "security",
     list: [
       { key: "jwt", label: "JSON Web Token", src: jwt },
       { key: "oauth2", label: "OAuth 2.0", src: oauth2 },
@@ -59,7 +105,7 @@ export default function Stacks() {
       id="stacks"
       className="border-b border-[var(--border-color)] flex justify-center w-full px-4 sm:px-6"
     >
-      <div className="border-x border-[var(--border-color)] py-6 sm:py-10 px-4 sm:px-8 w-full flex justify-center">
+      <div className="border-x border-[var(--border-color)] py-6 sm:py-10 px-4 sm:px-8 w-full max-w-7xl flex justify-center">
         <div className="flex w-full flex-col gap-6 md:gap-8 max-w-6xl cursor-default">
           <h1 className="font-bungee text-2xl sm:text-3xl font-bold text-[var(--text-hover)]">
             {t("title")}

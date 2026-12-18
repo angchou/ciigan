@@ -13,6 +13,8 @@ import en_projects from "./en/projects.json";
 import vi_projects from "./vi/projects.json";
 import en_education from "./en/education.json";
 import vi_education from "./vi/education.json";
+import en_activities from "./en/activities.json";
+import vi_activities from "./vi/activities.json";
 import en_stacks from "./en/stacks.json";
 import vi_stacks from "./vi/stacks.json";
 import en_certificates from "./en/certificates.json";
@@ -34,6 +36,7 @@ if (!i18n.isInitialized) {
           experience: en_experience,
           projects: en_projects,
           education: en_education,
+          activities: en_activities,
           stacks: en_stacks,
           certificates: en_certificates,
           contacts: en_contacts,
@@ -44,6 +47,7 @@ if (!i18n.isInitialized) {
           experience: vi_experience,
           projects: vi_projects,
           education: vi_education,
+          activities: vi_activities,
           stacks: vi_stacks,
           certificates: vi_certificates,
           contacts: vi_contacts,

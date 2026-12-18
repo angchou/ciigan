@@ -7,6 +7,7 @@ import {
   BriefcaseBusiness,
   Folder,
   BookOpenText,
+  Users,
   BicepsFlexed,
   ShieldCheck,
   Phone,
@@ -25,6 +26,10 @@ const navItems = [
   {
     id: "education",
     icon: <BookOpenText className={iconSize} />,
+  },
+  {
+    id: "activities",
+    icon: <Users className={iconSize} />,
   },
   { id: "stacks", icon: <BicepsFlexed className={iconSize} /> },
   {

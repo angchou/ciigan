@@ -7,8 +7,14 @@ import { useTranslation } from "next-i18next/pages";
 
 const projects = [
   {
+    id: "logicfood",
+    website: "https://logicfood-two.vercel.app",
+    frontend_github_href: "https://github.com/angchou/IS207.R12-Project",
+    backend_github_href: "https://github.com/angchou/IS207.R12-Backend",
+  },
+  {
     id: "coffee_pos",
-    website: "https://angchou.github.io/IS208Q21-web/#/home",
+    website: "",
     frontend_github_href: "https://github.com/angchou/coffee_pos_client",
     backend_github_href: "https://github.com/angchou/coffee_pos_server",
   },
@@ -28,7 +34,7 @@ export default function Projects() {
       id="projects"
       className="border-b border-[var(--border-color)] flex justify-center w-full px-4 sm:px-6"
     >
-      <div className="border-x border-[var(--border-color)] py-6 sm:py-10 px-4 sm:px-8 w-full flex justify-center">
+      <div className="border-x border-[var(--border-color)] py-6 sm:py-10 px-4 sm:px-8 w-full max-w-7xl flex justify-center">
         <div className="flex flex-col gap-6 md:gap-8 w-full max-w-6xl cursor-default">
           <h1 className="text-2xl font-bungee sm:text-3xl font-bold text-[var(--text-hover)]">
             {t("title")}

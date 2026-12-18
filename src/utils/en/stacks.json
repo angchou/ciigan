@@ -3,7 +3,8 @@
   "types": {
     "technology": "Technology",
     "management": "Management",
-    "security": "Security"
-  },
-  "tools": "Tools"
+    "security": "Security",
+    "tools": "Tools",
+    "analysis": "Business Analysis"
+  }
 }

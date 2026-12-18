@@ -47,7 +47,7 @@ export default function Education() {
       id="education"
       className="border-b border-[var(--border-color)] flex justify-center w-full px-4 sm:px-6"
     >
-      <div className="border-x border-[var(--border-color)] pt-14 2xl:pt-28 pb-28 px-4 w-full flex justify-center">
+      <div className="border-x border-[var(--border-color)] pt-14 2xl:pt-28 pb-28 px-4 w-full max-w-7xl flex justify-center">
         <div className="flex flex-col w-6xl cursor-default gap-6 md:gap-8">
           <h1 className="font-bungee mb-3 text-2xl sm:text-3xl font-bold text-[var(--text-hover)]">
             {t("title")}
@@ -56,7 +56,7 @@ export default function Education() {
           <div className="relative w-full m-auto">
             <div className="absolute top-1/2 left-0 w-full h-[2px] bg-[var(--border-color)] -translate-y-1/2" />
 
-            <div className="absolute top-1/2 left-0 -translate-y-1 w-full z-30 pointer-events-none">
+            <div className="@container absolute top-1/2 left-0 -translate-y-1 w-full z-30 pointer-events-none">
               <div
                 onMouseEnter={() => setIsHovered(true)}
                 onMouseLeave={() => setIsHovered(false)}
