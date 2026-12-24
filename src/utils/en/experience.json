@@ -1,3 +1,18 @@
 {
-  "title": "Looking for a job..."
+  "title": "Experience",
+  "current": "Current",
+  "duration": {
+    "yr": "yr",
+    "yrs": "yrs",
+    "mo": "mo",
+    "mos": "mos"
+  },
+  "items": {
+    "tma": {
+      "role": "Business Analyst Intern",
+      "company": "TMA Solutions",
+      "type": "Internship",
+      "period": "Dec 2026 - Present"
+    }
+  }
 }

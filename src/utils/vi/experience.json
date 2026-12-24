@@ -1,3 +1,18 @@
 {
-  "title": "Mình vẫn đang tìm kiếm việc làm..."
+  "title": "Kinh nghiệm",
+  "current": "Hiện tại",
+  "duration": {
+    "yr": "năm",
+    "yrs": "năm",
+    "mo": "tháng",
+    "mos": "tháng"
+  },
+  "items": {
+    "tma": {
+      "role": "Thực tập sinh Business Analyst (BA)",
+      "company": "TMA Solutions",
+      "type": "Thực tập",
+      "period": "Thg 12 2026 - Hiện tại"
+    }
+  }
 }
